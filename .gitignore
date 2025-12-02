@@ -1,8 +1,12 @@
  # General
 .DS_Store
-/backend/.env
+.gemini
+GEMINI.md
 
+/backend/.env
 /backend/node_modules
+/backend/package-lock.json
+
 /frontend/node_modules
 
 
