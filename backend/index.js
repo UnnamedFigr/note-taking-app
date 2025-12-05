@@ -45,8 +45,11 @@ app.put("/notes/:id", async (req, res) => {
       [description, id]
     );
     if (result.rowCount === 0) {
-      res.status(404).json("Could NOT change note description.");
+      return res.status(404).json("Could NOT change note description.");
     }
+
+    res.json(`Note with id ${id} was updated`);
+
   } catch (err) {
     console.log(err.message);
     res.status(500).send("Server error");

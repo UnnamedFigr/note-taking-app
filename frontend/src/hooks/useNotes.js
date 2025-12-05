@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallBack, useCallback } from "react";
+import { useState, useEffect, useCallback } from "react";
 
 export function useNotes() {
   const [notes, setNotes] = useState([]);
