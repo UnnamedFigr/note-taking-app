@@ -82,7 +82,7 @@ app.post("/notes", async (req, res) => {
       [description]
     );
 
-    res.json(note.rows[0]);
+    res.json({body: note.rows[0], message:"successfully created note"});
   } catch (err) {
     console.log(err.message);
     res.status(500).send("Server error");
